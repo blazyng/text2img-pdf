@@ -1,2 +1,6 @@
 # requirements.txt
-functions-framework==3.*
+functions-framework
+google-cloud-storage
+google-cloud-secret-manager
+Pillow
+pypdf
